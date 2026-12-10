@@ -96,6 +96,8 @@ p {
 a[href="#main"] {
     position: absolute;
     left: -9999px;
+    background-color: white;
+    color: #00274C;
 }
 
 a[href="#main"]:focus {
